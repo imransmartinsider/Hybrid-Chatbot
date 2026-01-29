@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# OS / Editor
+.vscode/
+.DS_Store
+
+# Vector DB (generated)
+vector_db/
+
+# Jupyter
+.ipynb_checkpoints/
